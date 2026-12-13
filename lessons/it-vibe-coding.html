@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="lessons.js"></script>
+<script src="../assets/lesson.js"></script>
+<script>
+// Phrases: [speaker ("you" or other), English, IPA (one token per English word), Polish, optional note]
+lesson({
+  type: "phrases",
+  intro: "Słówka, które słyszysz, kiedy z kimś „vibe codujesz”: Git, GitHub i praca z AI. Każde słowo jest w krótkim zdaniu, a pod tłumaczeniem jest proste wyjaśnienie, co ono znaczy. W polskich firmach IT też mówi się „commit”, „branch” czy „merge”, więc te słowa przydadzą ci się w obu językach.",
+  other: "Kolega",
+  legend: ["to, co mówisz ty", "to, co możesz usłyszeć od kolegi albo od AI"],
+  tips: [
+    "Najpierw „Zakryj: Polski”. Przeczytaj zdanie na głos, zgadnij, co znaczy, i odkryj tłumaczenie z wyjaśnieniem.",
+    "Nie ucz się definicji na pamięć. Wystarczy, że rozumiesz, co się dzieje, kiedy ktoś mówi „I've opened a pull request”.",
+    "Cała droga zmiany w kodzie to: <b>branch → commit → push → pull request → code review → merge → deploy</b>. Spróbuj opowiedzieć ją Maćkowi po angielsku.",
+    "Najlepsza praktyka: usiądźcie razem do vibe codingu i nazywaj na głos każdy krok, który widzisz na ekranie.",
+  ],
+  stages: [
+  { en: "The basics", pl: "Podstawy: repozytorium i błędy", items: [
+    ["other", "The code is in a repository on GitHub.", "ðə kəʊd ɪz ɪn ə rɪˈpɒzɪtri ɒn ˈɡɪthʌb", "Kod jest w repozytorium na GitHubie.", "Repository (w skrócie repo) to folder z całym kodem projektu i historią wszystkich zmian. GitHub to strona, na której trzyma się repozytoria."],
+    ["you", "Can you send me the link to the repo?", "kən juː send miː ðə lɪŋk tə ðə ˈriːpəʊ", "Możesz mi wysłać link do repo?"],
+    ["you", "I cloned the repo to my laptop.", "aɪ kləʊnd ðə ˈriːpəʊ tə maɪ ˈlæptɒp", "Sklonowałam repo na laptopa.", "Clone to pobranie pełnej kopii repozytorium na swój komputer."],
+    ["other", "There's a bug on the login page.", "ðeəz ə bʌɡ ɒn ðə ˈlɒɡɪn peɪdʒ", "Na stronie logowania jest błąd.", "Bug to błąd w programie (dosłownie „robak”)."],
+    ["you", "I found a bug. I'll fix it.", "aɪ faʊnd ə bʌɡ aɪl fɪks ɪt", "Znalazłam błąd. Naprawię go.", "Fix to „naprawić”, a „a fix” to poprawka."],
+    ["other", "Can you open an issue for that?", "kən juː ˈəʊpən ən ˈɪʃuː fə ðæt", "Możesz założyć na to issue?", "Issue (czytaj „iszu”) to zgłoszenie na GitHubie: opis błędu albo pomysłu, co trzeba zrobić. Taka karteczka z zadaniem."],
+  ]},
+  { en: "Saving changes with Git", pl: "Git: zapisywanie zmian", items: [
+    ["you", "I made a small change in the file.", "aɪ meɪd ə smɔːl tʃeɪndʒ ɪn ðə faɪl", "Zrobiłam małą zmianę w pliku."],
+    ["you", "I committed my changes.", "aɪ kəˈmɪtɪd maɪ ˈtʃeɪndʒɪz", "Zrobiłam commit swoich zmian.", "Commit to zapisanie paczki zmian w historii projektu, z krótkim opisem. Jak punkt zapisu w grze: zawsze można do niego wrócić."],
+    ["other", "Write a short commit message.", "raɪt ə ʃɔːt kəˈmɪt ˈmesɪdʒ", "Napisz krótki opis commita.", "Commit message to jedno zdanie o tym, co zmieniłaś, np. „Fix the menu on mobile”."],
+    ["you", "I pushed it to GitHub.", "aɪ pʊʃt ɪt tə ˈɡɪthʌb", "Wypchnęłam to na GitHuba.", "Push to wysłanie swoich commitów z komputera na GitHuba."],
+    ["other", "Pull the latest changes first.", "pʊl ðə ˈleɪtɪst ˈtʃeɪndʒɪz fɜːst", "Najpierw pobierz najnowsze zmiany.", "Pull to ściągnięcie z GitHuba tego, co zmienili inni. Odwrotność push."],
+    ["you", "I'm working on a new branch.", "aɪm ˈwɜːkɪŋ ɒn ə njuː brɑːntʃ", "Pracuję na nowej gałęzi.", "Branch (gałąź) to osobna wersja kodu, na której robisz zmiany, nie ruszając głównej wersji."],
+    ["other", "Don't push to main.", "dəʊnt pʊʃ tə meɪn", "Nie wypychaj na main.", "Main to główna gałąź, czyli wersja, która naprawdę działa i którą widzą ludzie."],
+  ]},
+  { en: "Pull requests and code review", pl: "Pull request i code review", items: [
+    ["you", "I've opened a pull request.", "aɪv ˈəʊpənd ə pʊl rɪˈkwest", "Otworzyłam pull requesta.", "Pull request (PR) to prośba: „sprawdźcie zmiany z mojej gałęzi i dołączcie je do main”."],
+    ["other", "Could you review my PR?", "kʊd juː rɪˈvjuː maɪ ˌpiːˈɑː", "Możesz przejrzeć mojego PR-a?", "Review to przejrzenie i ocena czyichś zmian."],
+    ["other", "I left a few comments in the code review.", "aɪ left ə fjuː ˈkɒments ɪn ðə kəʊd rɪˈvjuː", "Zostawiłem kilka komentarzy w code review.", "Code review to sprawdzanie kodu przez drugą osobę przed scaleniem. Uwagi w review to normalna rzecz, nie krytyka."],
+    ["you", "Good point, I'll change it.", "ɡʊd pɔɪnt aɪl tʃeɪndʒ ɪt", "Słuszna uwaga, zmienię to."],
+    ["other", "Looks good to me. Approved.", "lʊks ɡʊd tə miː əˈpruːvd", "Wygląda dobrze. Zatwierdzam.", "W komentarzach często pisze się skrótem: LGTM."],
+    ["you", "Can I merge it now?", "kən aɪ mɜːdʒ ɪt naʊ", "Mogę to już zmergować?", "Merge to scalenie: dołączenie zmian z gałęzi do main."],
+    ["other", "There's a merge conflict.", "ðeəz ə mɜːdʒ ˈkɒnflɪkt", "Jest konflikt przy scalaniu.", "Dwie osoby zmieniły to samo miejsce w kodzie i Git nie wie, którą wersję zostawić. Trzeba wybrać ręcznie."],
+    ["you", "It's merged and deployed.", "ɪts mɜːdʒd ənd dɪˈplɔɪd", "Jest scalone i wdrożone.", "Deploy to wdrożenie, czyli opublikowanie nowej wersji, żeby ludzie mogli jej używać."],
+  ]},
+  { en: "Automation", pl: "Automatyzacja: workflow i GitHub Actions", items: [
+    ["other", "Our workflow is simple: branch, pull request, review, merge.", "aʊə ˈwɜːkfləʊ ɪz ˈsɪmpl brɑːntʃ pʊl rɪˈkwest rɪˈvjuː mɜːdʒ", "Nasz sposób pracy jest prosty: gałąź, pull request, review, merge.", "Workflow to ustalona kolejność kroków w pracy. Na GitHubie workflow to też plik, który opisuje, co ma się dziać automatycznie."],
+    ["other", "A GitHub Action runs the tests automatically.", "ə ˈɡɪthʌb ˈækʃn rʌnz ðə tests ˌɔːtəˈmætɪkli", "GitHub Action automatycznie uruchamia testy.", "GitHub Action to automat na GitHubie, który sam coś robi, np. po każdym pushu: odpala testy albo publikuje stronę."],
+    ["other", "The tests failed.", "ðə tests feɪld", "Testy nie przeszły.", "Failed to czerwony krzyżyk przy PR-ze. Passed to zielony ptaszek."],
+    ["you", "All the checks passed.", "ɔːl ðə tʃeks pɑːst", "Wszystkie sprawdzenia przeszły.", "Checks to automatyczne sprawdzenia, które GitHub robi przy każdym PR-ze."],
+    ["you", "The site is live now.", "ðə saɪt ɪz laɪv naʊ", "Strona jest już opublikowana.", "Live (czytaj „lajw”) znaczy „działa i każdy może to zobaczyć”."],
+    ["you", "It works on my computer.", "ɪt wɜːks ɒn maɪ kəmˈpjuːtə", "U mnie działa.", "Klasyczny żart programistów, kiedy coś działa u jednej osoby, a u innych nie."],
+  ]},
+  { en: "Working with AI", pl: "Praca z AI", items: [
+    ["you", "I wrote a prompt for Claude.", "aɪ rəʊt ə prɒmpt fə klɔːd", "Napisałam prompt dla Claude'a.", "Prompt to polecenie albo pytanie, które piszesz do AI."],
+    ["you", "Which model are you using?", "wɪtʃ ˈmɒdl ə juː ˈjuːzɪŋ", "Jakiego modelu używasz?", "Model to konkretna wersja AI, np. Claude Opus albo Claude Sonnet. Różnią się szybkością i tym, jak dobrze myślą."],
+    ["other", "The agent can edit files and run commands.", "ðiː ˈeɪdʒənt kən ˈedɪt faɪlz ənd rʌn kəˈmɑːndz", "Agent może edytować pliki i uruchamiać polecenia.", "Agent to AI, które samo wykonuje zadanie krok po kroku, a nie tylko odpowiada na pytania."],
+    ["you", "Give it more context.", "ɡɪv ɪt mɔː ˈkɒntekst", "Daj mu więcej kontekstu.", "Context to wszystko, co AI „widzi” w rozmowie: twoje wiadomości, pliki i wcześniejsze odpowiedzi. Lepszy kontekst daje lepszą odpowiedź."],
+    ["you", "Let's add a connector to Google Drive.", "lets æd ə kəˈnektə tə ˈɡuːɡl draɪv", "Dodajmy connector do Google Drive.", "Connector to połączenie AI z inną aplikacją (Gmail, Drive, GitHub), żeby AI mogło tam czytać i coś robić."],
+    ["other", "I made a skill for this task.", "aɪ meɪd ə skɪl fə ðɪs tɑːsk", "Zrobiłem skill do tego zadania.", "Skill (umiejętność) to zapisana instrukcja dla AI, jak wykonać konkretne zadanie. AI sięga po nią, gdy jest potrzebna."],
+    ["other", "Install the plugin first.", "ɪnˈstɔːl ðə ˈplʌɡɪn fɜːst", "Najpierw zainstaluj plugin.", "Plugin to dodatek, który daje programowi nowe funkcje. W Claude Code jeden plugin może zawierać kilka skilli i connectorów naraz."],
+    ["you", "Can you explain what you changed?", "kən juː ɪkˈspleɪn wɒt juː tʃeɪndʒd", "Możesz wyjaśnić, co zmieniłeś?"],
+    ["you", "That's not what I meant. Let's try again.", "ðæts nɒt wɒt aɪ ment lets traɪ əˈɡen", "Nie o to mi chodziło. Spróbujmy jeszcze raz."],
+    ["you", "Undo that, please.", "ʌnˈduː ðæt pliːz", "Cofnij to, proszę."],
+  ]},
+  { en: "Vibe coding together", pl: "Vibe coding razem", items: [
+    ["other", "Vibe coding means you describe what you want, and AI writes the code.", "vaɪb ˈkəʊdɪŋ miːnz juː dɪˈskraɪb wɒt juː wɒnt ənd ˌeɪˈaɪ raɪts ðə kəʊd", "Vibe coding to opisywanie, czego chcesz, a AI pisze za ciebie kod."],
+    ["you", "I want to add a button here.", "aɪ wɒnt tə æd ə ˈbʌtn hɪə", "Chcę tu dodać przycisk."],
+    ["you", "It doesn't work. I get an error.", "ɪt ˈdʌznt wɜːk aɪ ɡet ən ˈerə", "Nie działa. Wyskakuje błąd.", "Error to komunikat o błędzie. Skopiuj go całego do AI, to najszybsza droga do poprawki."],
+    ["you", "Can you show me the preview?", "kən juː ʃəʊ miː ðə ˈpriːvjuː", "Pokażesz mi podgląd?", "Preview to podgląd, jak zmiana wygląda, zanim trafi na main."],
+    ["you", "Let's commit this and open a PR.", "lets kəˈmɪt ðɪs ənd ˈəʊpən ə ˌpiːˈɑː", "Zróbmy commit i otwórzmy PR-a."],
+  ]},
+],
+});
+</script>

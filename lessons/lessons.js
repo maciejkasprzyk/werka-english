@@ -14,4 +14,5 @@ const LESSONS = [
   { slug: "telefon", title: "Telefon i wiadomości", desc: "Odbieranie i dzwonienie, problemy z zasięgiem, krótkie wiadomości." },
   { slug: "praca-spotkania", title: "Praca: spotkania i maile", desc: "Zabieranie głosu na spotkaniu, mówienie o postępach, krótkie maile." },
   { slug: "praca-o-sobie", title: "Praca: mówienie o sobie", desc: "Kilka zdań o sobie, doświadczenie i umiejętności, rozmowa o pracę." },
+  { slug: "it-vibe-coding", title: "IT: Git, GitHub i praca z AI", desc: "Słówka do vibe codingu: commit, branch, pull request, merge, prompt, agent i inne." },
 ];
